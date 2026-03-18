@@ -4,9 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d75b61f6-0e6c-435a-8032-43196ac5f9a1" name="Changes" comment="main.py atualizado e funcional">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-    </list>
+    <list default="true" id="d75b61f6-0e6c-435a-8032-43196ac5f9a1" name="Changes" comment="readme.md escrito" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -106,7 +104,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1773839634238</updated>
-      <workItem from="1773839635245" duration="4060000" />
+      <workItem from="1773839635245" duration="4370000" />
     </task>
     <task id="LOCAL-00001" summary="init">
       <option name="closed" value="true" />
@@ -156,7 +154,23 @@
       <option name="project" value="LOCAL" />
       <updated>1773847210882</updated>
     </task>
-    <option name="localTasksCounter" value="7" />
+    <task id="LOCAL-00007" summary="main.py atualizado e funcional">
+      <option name="closed" value="true" />
+      <created>1773847217463</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1773847217463</updated>
+    </task>
+    <task id="LOCAL-00008" summary="readme.md escrito">
+      <option name="closed" value="true" />
+      <created>1773847526247</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1773847526247</updated>
+    </task>
+    <option name="localTasksCounter" value="9" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -168,9 +182,10 @@
     <MESSAGE value="auth.py criado e funcional" />
     <MESSAGE value="database.py corrigido o return" />
     <MESSAGE value="main.py atualizado e funcional" />
-    <option name="LAST_COMMIT_MESSAGE" value="main.py atualizado e funcional" />
+    <MESSAGE value="readme.md escrito" />
+    <option name="LAST_COMMIT_MESSAGE" value="readme.md escrito" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
-    <SUITE FILE_PATH="coverage/AuthenticadorPython$main.coverage" NAME="main Coverage Results" MODIFIED="1773846866473" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/AuthenticadorPython$main.coverage" NAME="main Coverage Results" MODIFIED="1773847218326" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>
