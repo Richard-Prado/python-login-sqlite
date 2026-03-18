@@ -4,10 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d75b61f6-0e6c-435a-8032-43196ac5f9a1" name="Changes" comment="init">
-      <change afterPath="$PROJECT_DIR$/database.py" afterDir="false" />
+    <list default="true" id="d75b61f6-0e6c-435a-8032-43196ac5f9a1" name="Changes" comment="main.py atualizado e funcional">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/db.py" beforeDir="false" afterPath="$PROJECT_DIR$/auth.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -108,7 +106,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1773839634238</updated>
-      <workItem from="1773839635245" duration="3132000" />
+      <workItem from="1773839635245" duration="4060000" />
     </task>
     <task id="LOCAL-00001" summary="init">
       <option name="closed" value="true" />
@@ -118,7 +116,47 @@
       <option name="project" value="LOCAL" />
       <updated>1773839903205</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="create DB context">
+      <option name="closed" value="true" />
+      <created>1773846317537</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1773846317537</updated>
+    </task>
+    <task id="LOCAL-00003" summary="create DB context">
+      <option name="closed" value="true" />
+      <created>1773846340167</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1773846340167</updated>
+    </task>
+    <task id="LOCAL-00004" summary="auth.py criado e funcional">
+      <option name="closed" value="true" />
+      <created>1773847162442</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1773847162442</updated>
+    </task>
+    <task id="LOCAL-00005" summary="database.py corrigido o return">
+      <option name="closed" value="true" />
+      <created>1773847176025</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1773847176025</updated>
+    </task>
+    <task id="LOCAL-00006" summary="main.py atualizado e funcional">
+      <option name="closed" value="true" />
+      <created>1773847210882</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1773847210882</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -126,9 +164,13 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="init" />
-    <option name="LAST_COMMIT_MESSAGE" value="init" />
+    <MESSAGE value="create DB context" />
+    <MESSAGE value="auth.py criado e funcional" />
+    <MESSAGE value="database.py corrigido o return" />
+    <MESSAGE value="main.py atualizado e funcional" />
+    <option name="LAST_COMMIT_MESSAGE" value="main.py atualizado e funcional" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
-    <SUITE FILE_PATH="coverage/AuthenticadorPython$main.coverage" NAME="main Coverage Results" MODIFIED="1773839710411" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/AuthenticadorPython$main.coverage" NAME="main Coverage Results" MODIFIED="1773846866473" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>
